@@ -283,8 +283,8 @@ python3 src/analysis/generate_figures.py \
 
 ```bash
 # Clone repository
-git clone https://github.com/pocotu/Benchmarks-PQC.git
-cd Benchmarks-PQC
+git clone https://github.com/pocotu/Benchmark-PQC.git
+cd Benchmark-PQC
 
 # Check environment
 make check-env
@@ -311,8 +311,8 @@ sudo apt-get install -y \
     python3-dev python3-pip git
 
 # Clone repository
-git clone https://github.com/pocotu/Benchmarks-PQC.git
-cd Benchmarks-PQC
+git clone https://github.com/pocotu/Benchmark-PQC.git
+cd Benchmark-PQC
 
 # Install Python dependencies
 make install-analysis-deps
@@ -433,7 +433,7 @@ chmod +x pqc-bench.sh scripts/*.py
 
 ## 10. Contact and Support
 
-**Repository:** https://github.com/pocotu/Benchmarks-PQC  
-**Issues:** https://github.com/pocotu/Benchmarks-PQC/issues
+**Repository:** https://github.com/pocotu/Benchmark-PQC  
+**Issues:** https://github.com/pocotu/Benchmark-PQC/issues
 
 ---

@@ -28,8 +28,8 @@ sudo apt install build-essential cmake git python3 python3-pip \
 ### Installation
 
 ```bash
-git clone https://github.com/pocotu/Benchmarks-PQC.git
-cd Benchmarks-PQC
+git clone https://github.com/pocotu/Benchmark-PQC.git
+cd Benchmark-PQC
 
 # Build liboqs and benchmarks
 make setup-complete
@@ -53,7 +53,7 @@ python3 verify_checksums.py
 ## Repository Structure
 
 ```
-Benchmarks-PQC/
+Benchmark-PQC/
 ├── src/
 │   ├── benchmarks/      # C benchmark implementations for ML-KEM/ML-DSA
 │   ├── core/            # Benchmark engine and interfaces
